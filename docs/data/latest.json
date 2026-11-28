@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "11/28/26 05:15 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_15AM.pdf",
-  "slot": "2026-11-28T05:15:00-05:00",
-  "fetched_at": "2026-11-28T10:18:56+00:00"
+  "label": "11/28/26 01:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_01_15PM.pdf",
+  "slot": "2026-11-28T13:15:00-05:00",
+  "fetched_at": "2026-11-28T18:17:48+00:00"
  },
  "players": [
   {
@@ -151,6 +151,66 @@
    "notable": false
   },
   {
+   "name": "Tyler Bilodeau",
+   "team": "Brooklyn Nets",
+   "matchup": "BKN@CHA",
+   "game_date": "11/28/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Joshua Jefferson",
+   "team": "Brooklyn Nets",
+   "matchup": "BKN@CHA",
+   "game_date": "11/28/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Drake Powell",
+   "team": "Brooklyn Nets",
+   "matchup": "BKN@CHA",
+   "game_date": "11/28/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Nolan Traore",
+   "team": "Brooklyn Nets",
+   "matchup": "BKN@CHA",
+   "game_date": "11/28/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": 154,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Moritz Wagner",
+   "team": "Brooklyn Nets",
+   "matchup": "BKN@CHA",
+   "game_date": "11/28/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Michael Ajayi",
    "team": "Charlotte Hornets",
    "matchup": "BKN@CHA",
@@ -168,7 +228,7 @@
    "matchup": "BKN@CHA",
    "game_date": "11/28/2026",
    "game_time": "06:00",
-   "status": "Questionable",
+   "status": "Probable",
    "reason": "Concussion Protocol",
    "rank": 99,
    "watch": false,
@@ -204,7 +264,7 @@
    "matchup": "BKN@CHA",
    "game_date": "11/28/2026",
    "game_time": "06:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Hip Soreness / Tightness",
    "rank": 169,
    "watch": false,
@@ -259,6 +319,18 @@
    "notable": false
   },
   {
+   "name": "Josh Giddey",
+   "team": "Chicago Bulls",
+   "matchup": "IND@CHI",
+   "game_date": "11/28/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Ankle Soreness",
+   "rank": 197,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Norman Powell",
    "team": "Chicago Bulls",
    "matchup": "IND@CHI",
@@ -300,7 +372,7 @@
    "matchup": "IND@CHI",
    "game_date": "11/28/2026",
    "game_time": "08:00",
-   "status": "Out",
+   "status": "Questionable",
    "reason": "G League - On Assignment",
    "rank": null,
    "watch": false,
@@ -408,7 +480,7 @@
    "matchup": "PHI@HOU",
    "game_date": "11/28/2026",
    "game_time": "08:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Right Patellofemoral Pain",
    "rank": null,
    "watch": false,
@@ -459,7 +531,7 @@
    "game_time": "06:00",
    "matchup": "BKN@CHA",
    "team": "Brooklyn Nets",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "11/28/2026",
