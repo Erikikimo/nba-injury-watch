@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/05/26 03:30 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_03_30AM.pdf",
-  "slot": "2026-12-05T03:30:00-05:00",
-  "fetched_at": "2026-12-05T08:30:22+00:00"
+  "label": "12/05/26 12:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_15PM.pdf",
+  "slot": "2026-12-05T12:15:00-05:00",
+  "fetched_at": "2026-12-05T17:25:48+00:00"
  },
  "players": [
   {
@@ -221,6 +221,78 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Paolo Banchero",
+   "team": "Orlando Magic",
+   "matchup": "ORL@CLE",
+   "game_date": "12/06/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right High Ankle Spain",
+   "rank": 60,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Colin Castleton",
+   "team": "Orlando Magic",
+   "matchup": "ORL@CLE",
+   "game_date": "12/06/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jonathan Isaac",
+   "team": "Orlando Magic",
+   "matchup": "ORL@CLE",
+   "game_date": "12/06/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Alex Morales",
+   "team": "Orlando Magic",
+   "matchup": "ORL@CLE",
+   "game_date": "12/06/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Izaiyah Nelson",
+   "team": "Orlando Magic",
+   "matchup": "ORL@CLE",
+   "game_date": "12/06/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Injury Recovery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Noah Penda",
+   "team": "Orlando Magic",
+   "matchup": "ORL@CLE",
+   "game_date": "12/06/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Partially Torn Hamstring",
+   "rank": null,
+   "watch": false,
+   "notable": false
   }
  ],
  "teams": [
@@ -278,7 +350,7 @@
    "game_time": "06:00",
    "matchup": "ORL@CLE",
    "team": "Orlando Magic",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/06/2026",
