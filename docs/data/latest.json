@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/05/26 06:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_15PM.pdf",
-  "slot": "2026-12-05T18:15:00-05:00",
-  "fetched_at": "2026-12-05T23:22:23+00:00"
+  "label": "12/05/26 11:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_11_00PM.pdf",
+  "slot": "2026-12-05T23:00:00-05:00",
+  "fetched_at": "2026-12-06T04:04:07+00:00"
  },
  "players": [
   {
@@ -290,6 +290,150 @@
    "game_time": "03:30",
    "status": "Out",
    "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Probable",
+   "reason": "Injury/Illness - Left Ankle Tenosynovitis",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kam Jones",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Bogoljub Markovic",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Cormac Ryan",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Myles Turner",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right MCL Sprain",
+   "rank": 104,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jonas Aidoo",
+   "team": "Utah Jazz",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kobe Bufkin",
+   "team": "Utah Jazz",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Josh Green",
+   "team": "Utah Jazz",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Ankle Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Harrison Ingram",
+   "team": "Utah Jazz",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jaren Jackson Jr.",
+   "team": "Utah Jazz",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right MCL Tear",
+   "rank": 188,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Lauri Markkanen",
+   "team": "Utah Jazz",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hand Fracture",
+   "rank": 62,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Svi Mykhailiuk",
+   "team": "Utah Jazz",
+   "matchup": "MIL@UTA",
+   "game_date": "12/06/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Calf Strain",
    "rank": null,
    "watch": false,
    "notable": false
@@ -809,6 +953,54 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "DaRon Holmes II",
+   "team": "Denver Nuggets",
+   "matchup": "SAC@DEN",
+   "game_date": "12/06/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Bryce Hopkins",
+   "team": "Denver Nuggets",
+   "matchup": "SAC@DEN",
+   "game_date": "12/06/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Spencer Jones",
+   "team": "Denver Nuggets",
+   "matchup": "SAC@DEN",
+   "game_date": "12/06/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Thumb Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Cam Whitmore",
+   "team": "Denver Nuggets",
+   "matchup": "SAC@DEN",
+   "game_date": "12/06/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
   }
  ],
  "teams": [
@@ -852,14 +1044,14 @@
    "game_time": "05:00",
    "matchup": "MIL@UTA",
    "team": "Milwaukee Bucks",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/06/2026",
    "game_time": "05:00",
    "matchup": "MIL@UTA",
    "team": "Utah Jazz",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/06/2026",
@@ -929,7 +1121,7 @@
    "game_time": "09:00",
    "matchup": "SAC@DEN",
    "team": "Denver Nuggets",
-   "submitted": false
+   "submitted": true
   }
  ]
 }
