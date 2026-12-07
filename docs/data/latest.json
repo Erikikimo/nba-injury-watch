@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/06/26 04:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_15PM.pdf",
-  "slot": "2026-12-06T16:15:00-05:00",
-  "fetched_at": "2026-12-06T21:19:31+00:00"
+  "label": "12/06/26 09:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_09_30PM.pdf",
+  "slot": "2026-12-06T21:30:00-05:00",
+  "fetched_at": "2026-12-07T02:41:05+00:00"
  },
  "players": [
   {
@@ -324,7 +324,7 @@
    "matchup": "ORL@CLE",
    "game_date": "12/06/2026",
    "game_time": "06:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Oblique Strain",
    "rank": 58,
    "watch": false,
@@ -360,7 +360,7 @@
    "matchup": "ORL@CLE",
    "game_date": "12/06/2026",
    "game_time": "06:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Illness",
    "rank": 116,
    "watch": false,
@@ -456,7 +456,7 @@
    "matchup": "WAS@NYK",
    "game_date": "12/06/2026",
    "game_time": "06:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Right Hamstring Tightness",
    "rank": 75,
    "watch": false,
@@ -588,7 +588,7 @@
    "matchup": "LAC@MIN",
    "game_date": "12/06/2026",
    "game_time": "07:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Illness",
    "rank": 29,
    "watch": false,
@@ -636,7 +636,7 @@
    "matchup": "LAL@OKC",
    "game_date": "12/06/2026",
    "game_time": "07:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -660,7 +660,7 @@
    "matchup": "LAL@OKC",
    "game_date": "12/06/2026",
    "game_time": "07:00",
-   "status": "Probable",
+   "status": "Out",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -895,6 +895,126 @@
    "notable": true
   },
   {
+   "name": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "matchup": "MIA@IND",
+   "game_date": "12/07/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Return to Competition Reconditioning",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Quenton Jackson",
+   "team": "Indiana Pacers",
+   "matchup": "MIA@IND",
+   "game_date": "12/07/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)",
+   "rank": 129,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Ben Sheppard",
+   "team": "Indiana Pacers",
+   "matchup": "MIA@IND",
+   "game_date": "12/07/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Meniscus Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Michael Ajayi",
+   "team": "Charlotte Hornets",
+   "matchup": "CHA@TOR",
+   "game_date": "12/07/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kylan Boswell",
+   "team": "Charlotte Hornets",
+   "matchup": "CHA@TOR",
+   "game_date": "12/07/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "PJ Hall",
+   "team": "Charlotte Hornets",
+   "matchup": "CHA@TOR",
+   "game_date": "12/07/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kon Knueppel",
+   "team": "Charlotte Hornets",
+   "matchup": "CHA@TOR",
+   "game_date": "12/07/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Liam McNeeley",
+   "team": "Charlotte Hornets",
+   "matchup": "CHA@TOR",
+   "game_date": "12/07/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Hannes Steinbach",
+   "team": "Charlotte Hornets",
+   "matchup": "CHA@TOR",
+   "game_date": "12/07/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Coby White",
+   "team": "Charlotte Hornets",
+   "matchup": "CHA@TOR",
+   "game_date": "12/07/2026",
+   "game_time": "07:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Low Back Soreness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "RJ Barrett",
    "team": "Toronto Raptors",
    "matchup": "CHA@TOR",
@@ -1060,6 +1180,66 @@
    "reason": "Injury/Illness - Right Metacarpal Fracture",
    "rank": 83,
    "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jimmy Butler III",
+   "team": "Golden State Warriors",
+   "matchup": "GSW@NOP",
+   "game_date": "12/07/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right ACL Repair / Surgery",
+   "rank": null,
+   "watch": true,
+   "notable": true
+  },
+  {
+   "name": "Stephen Curry",
+   "team": "Golden State Warriors",
+   "matchup": "GSW@NOP",
+   "game_date": "12/07/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Oblique Tear",
+   "rank": 4,
+   "watch": true,
+   "notable": true
+  },
+  {
+   "name": "Moses Moody",
+   "team": "Golden State Warriors",
+   "matchup": "GSW@NOP",
+   "game_date": "12/07/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Gary Payton II",
+   "team": "Golden State Warriors",
+   "matchup": "GSW@NOP",
+   "game_date": "12/07/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Effusion / Swelling",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kristaps Porzingis",
+   "team": "Golden State Warriors",
+   "matchup": "GSW@NOP",
+   "game_date": "12/07/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Not With Team",
+   "rank": null,
+   "watch": true,
    "notable": true
   },
   {
@@ -1246,14 +1426,14 @@
    "game_time": "07:00",
    "matchup": "MIA@IND",
    "team": "Indiana Pacers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/07/2026",
    "game_time": "07:30",
    "matchup": "CHA@TOR",
    "team": "Charlotte Hornets",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/07/2026",
@@ -1281,7 +1461,7 @@
    "game_time": "08:00",
    "matchup": "GSW@NOP",
    "team": "Golden State Warriors",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/07/2026",
