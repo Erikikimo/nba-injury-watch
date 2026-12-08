@@ -1,11 +1,23 @@
 {
  "report": {
-  "label": "12/08/26 07:15 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_07_15AM.pdf",
-  "slot": "2026-12-08T07:15:00-05:00",
-  "fetched_at": "2026-12-08T12:26:17+00:00"
+  "label": "12/08/26 06:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_06_30PM.pdf",
+  "slot": "2026-12-08T18:30:00-05:00",
+  "fetched_at": "2026-12-08T23:41:47+00:00"
  },
  "players": [
+  {
+   "name": "Rafael Castro",
+   "team": "Atlanta Hawks",
+   "matchup": "BOS@ATL",
+   "game_date": "12/08/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Coach's Decision",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
   {
    "name": "Luguentz Dort",
    "team": "Atlanta Hawks",
@@ -79,6 +91,18 @@
    "notable": false
   },
   {
+   "name": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Personal Reasons",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Jayden Quaintance",
    "team": "San Antonio Spurs",
    "matchup": "SAS@MEM",
@@ -144,8 +168,8 @@
    "matchup": "SAS@MEM",
    "game_date": "12/08/2026",
    "game_time": "09:30",
-   "status": "Questionable",
-   "reason": "Injury/Illness - Right Hamstring Soreness",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
    "rank": 34,
    "watch": false,
    "notable": true
