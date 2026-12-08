@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/07/26 07:00 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_00AM.pdf",
-  "slot": "2026-12-07T07:00:00-05:00",
-  "fetched_at": "2026-12-07T12:06:59+00:00"
+  "label": "12/07/26 08:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_08_45PM.pdf",
+  "slot": "2026-12-07T20:45:00-05:00",
+  "fetched_at": "2026-12-08T01:52:02+00:00"
  },
  "players": [
   {
@@ -12,7 +12,7 @@
    "matchup": "MIA@IND",
    "game_date": "12/07/2026",
    "game_time": "07:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Left Toe Soreness",
    "rank": 17,
    "watch": false,
@@ -48,7 +48,7 @@
    "matchup": "MIA@IND",
    "game_date": "12/07/2026",
    "game_time": "07:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Ankle Sprain",
    "rank": 131,
    "watch": false,
@@ -168,7 +168,7 @@
    "matchup": "CHA@TOR",
    "game_date": "12/07/2026",
    "game_time": "07:30",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Low Back Soreness",
    "rank": null,
    "watch": false,
@@ -180,7 +180,7 @@
    "matchup": "CHA@TOR",
    "game_date": "12/07/2026",
    "game_time": "07:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Return to Competition Reconditioning",
    "rank": 180,
    "watch": false,
@@ -211,12 +211,24 @@
    "notable": true
   },
   {
+   "name": "Kevin McCullar Jr.",
+   "team": "Toronto Raptors",
+   "matchup": "CHA@TOR",
+   "game_date": "12/07/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Egor Demin",
    "team": "Brooklyn Nets",
    "matchup": "BKN@CHI",
    "game_date": "12/07/2026",
    "game_time": "08:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Back Stiffness",
    "rank": null,
    "watch": false,
@@ -307,12 +319,24 @@
    "notable": false
   },
   {
+   "name": "Josh Giddey",
+   "team": "Chicago Bulls",
+   "matchup": "BKN@CHI",
+   "game_date": "12/07/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
+   "rank": 197,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Norman Powell",
    "team": "Chicago Bulls",
    "matchup": "BKN@CHI",
    "game_date": "12/07/2026",
    "game_time": "08:00",
-   "status": "Doubtful",
+   "status": "Out",
    "reason": "Injury/Illness - Right Hamstring Strain",
    "rank": 128,
    "watch": false,
@@ -324,8 +348,8 @@
    "matchup": "BKN@CHI",
    "game_date": "12/07/2026",
    "game_time": "08:00",
-   "status": "Out",
-   "reason": "G League - Two-Way",
+   "status": "Available",
+   "reason": "-",
    "rank": null,
    "watch": false,
    "notable": false
@@ -360,7 +384,7 @@
    "matchup": "GSW@NOP",
    "game_date": "12/07/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Oblique Tear",
    "rank": 4,
    "watch": true,
@@ -432,7 +456,7 @@
    "matchup": "GSW@NOP",
    "game_date": "12/07/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Left Plantar Fasciitis",
    "rank": null,
    "watch": false,
@@ -444,7 +468,7 @@
    "matchup": "GSW@NOP",
    "game_date": "12/07/2026",
    "game_time": "08:00",
-   "status": "Probable",
+   "status": "Out",
    "reason": "Injury/Illness - Left Achilles Soreness",
    "rank": null,
    "watch": false,
@@ -470,6 +494,186 @@
    "game_time": "08:00",
    "status": "Out",
    "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Luguentz Dort",
+   "team": "Atlanta Hawks",
+   "matchup": "BOS@ATL",
+   "game_date": "12/08/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Shoulder AC Joint Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
+   "matchup": "BOS@ATL",
+   "game_date": "12/08/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Foot Fracture",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "CJ McCollum",
+   "team": "Atlanta Hawks",
+   "matchup": "BOS@ATL",
+   "game_date": "12/08/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Calf Strain",
+   "rank": 106,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Asa Newell",
+   "team": "Atlanta Hawks",
+   "matchup": "BOS@ATL",
+   "game_date": "12/08/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Great Toe Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Henri Veesaar",
+   "team": "Atlanta Hawks",
+   "matchup": "BOS@ATL",
+   "game_date": "12/08/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right ACL Repair / Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Tobias Harris",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Calf Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jayden Quaintance",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Cameron Boozer",
+   "team": "Memphis Grizzlies",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Medial Ankle Sprain",
+   "rank": 43,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Cedric Coward",
+   "team": "Memphis Grizzlies",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Calf Soreness",
+   "rank": 24,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jerami Grant",
+   "team": "Memphis Grizzlies",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Calf Strain",
+   "rank": 195,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "GG Jackson",
+   "team": "Memphis Grizzlies",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left 5th Metatarsal Fracture",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Ty Jerome",
+   "team": "Memphis Grizzlies",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Hamstring Soreness",
+   "rank": 34,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Karim Lopez",
+   "team": "Memphis Grizzlies",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Scotty Pippen Jr.",
+   "team": "Memphis Grizzlies",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Lumbar Disc Herniation",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Richie Saunders",
+   "team": "Memphis Grizzlies",
+   "matchup": "SAS@MEM",
+   "game_date": "12/08/2026",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Surgery",
    "rank": null,
    "watch": false,
    "notable": false
@@ -536,29 +740,22 @@
    "game_date": "12/08/2026",
    "game_time": "07:00",
    "matchup": "BOS@ATL",
-   "team": "Boston Celtics",
-   "submitted": false
-  },
-  {
-   "game_date": "12/08/2026",
-   "game_time": "07:00",
-   "matchup": "BOS@ATL",
    "team": "Atlanta Hawks",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/08/2026",
    "game_time": "09:30",
    "matchup": "SAS@MEM",
    "team": "San Antonio Spurs",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/08/2026",
    "game_time": "09:30",
    "matchup": "SAS@MEM",
    "team": "Memphis Grizzlies",
-   "submitted": false
+   "submitted": true
   }
  ]
 }
