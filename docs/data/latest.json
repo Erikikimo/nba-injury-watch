@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/10/26 06:00 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_00AM.pdf",
-  "slot": "2026-12-10T06:00:00-05:00",
-  "fetched_at": "2026-12-10T11:14:24+00:00"
+  "label": "12/10/26 11:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_11_15PM.pdf",
+  "slot": "2026-12-10T23:15:00-05:00",
+  "fetched_at": "2026-12-11T04:25:57+00:00"
  },
  "players": [
   {
@@ -24,8 +24,8 @@
    "matchup": "CHI@ORL",
    "game_date": "12/10/2026",
    "game_time": "07:00",
-   "status": "Probable",
-   "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
+   "status": "Available",
+   "reason": "-",
    "rank": 197,
    "watch": false,
    "notable": true
@@ -216,7 +216,7 @@
    "matchup": "DET@PHI",
    "game_date": "12/10/2026",
    "game_time": "07:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Cervical Spine Soreness",
    "rank": null,
    "watch": false,
@@ -257,6 +257,18 @@
    "rank": 134,
    "watch": false,
    "notable": true
+  },
+  {
+   "name": "Kobe Brown",
+   "team": "Indiana Pacers",
+   "matchup": "IND@WAS",
+   "game_date": "12/10/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
   },
   {
    "name": "Johnny Furphy",
@@ -307,6 +319,18 @@
    "notable": true
   },
   {
+   "name": "AJ Dybantsa",
+   "team": "Washington Wizards",
+   "matchup": "IND@WAS",
+   "game_date": "12/10/2026",
+   "game_time": "07:00",
+   "status": "Available",
+   "reason": "Injury/Illness - Illness",
+   "rank": 172,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Felix Okpara",
    "team": "Washington Wizards",
    "matchup": "IND@WAS",
@@ -348,7 +372,7 @@
    "matchup": "NYK@CHA",
    "game_date": "12/10/2026",
    "game_time": "07:00",
-   "status": "Doubtful",
+   "status": "Out",
    "reason": "Injury/Illness - Right Hamstring Tightness",
    "rank": 75,
    "watch": false,
@@ -456,7 +480,7 @@
    "matchup": "CLE@MIA",
    "game_date": "12/10/2026",
    "game_time": "07:30",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Great Toe Sprain",
    "rank": 49,
    "watch": false,
@@ -480,7 +504,7 @@
    "matchup": "CLE@MIA",
    "game_date": "12/10/2026",
    "game_time": "07:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Illness",
    "rank": 116,
    "watch": false,
@@ -499,12 +523,24 @@
    "notable": false
   },
   {
+   "name": "Ernest Udeh Jr.",
+   "team": "Cleveland Cavaliers",
+   "matchup": "CLE@MIA",
+   "game_date": "12/10/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Giannis Antetokounmpo",
    "team": "Miami Heat",
    "matchup": "CLE@MIA",
    "game_date": "12/10/2026",
    "game_time": "07:30",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Toe Soreness",
    "rank": 17,
    "watch": false,
@@ -540,7 +576,7 @@
    "matchup": "CLE@MIA",
    "game_date": "12/10/2026",
    "game_time": "07:30",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Ankle Sprain",
    "rank": 100,
    "watch": false,
@@ -571,12 +607,24 @@
    "notable": false
   },
   {
+   "name": "DeAndre Jordan",
+   "team": "New Orleans Pelicans",
+   "matchup": "NOP@BKN",
+   "game_date": "12/10/2026",
+   "game_time": "07:30",
+   "status": "Available",
+   "reason": "Injury/Illness - Illness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
    "matchup": "NOP@BKN",
    "game_date": "12/10/2026",
    "game_time": "07:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Left Plantar Fasciitis",
    "rank": null,
    "watch": false,
@@ -588,7 +636,7 @@
    "matchup": "NOP@BKN",
    "game_date": "12/10/2026",
    "game_time": "07:30",
-   "status": "Probable",
+   "status": "Out",
    "reason": "Injury/Illness - Left Achilles Soreness",
    "rank": null,
    "watch": false,
@@ -745,7 +793,7 @@
    "game_date": "12/10/2026",
    "game_time": "08:00",
    "status": "Out",
-   "reason": "G League - On Assignment",
+   "reason": "Injury/Illness - Left Ankle Sprain",
    "rank": null,
    "watch": false,
    "notable": false
@@ -768,7 +816,7 @@
    "matchup": "POR@DAL",
    "game_date": "12/10/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Knee Sprain",
    "rank": null,
    "watch": false,
@@ -816,7 +864,7 @@
    "matchup": "POR@DAL",
    "game_date": "12/10/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Illness",
    "rank": 115,
    "watch": false,
@@ -828,7 +876,7 @@
    "matchup": "TOR@MIL",
    "game_date": "12/10/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Return to Competition Reconditioning",
    "rank": 180,
    "watch": false,
@@ -890,6 +938,42 @@
    "game_time": "08:00",
    "status": "Out",
    "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kam Jones",
+   "team": "Milwaukee Bucks",
+   "matchup": "TOR@MIL",
+   "game_date": "12/10/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Cormac Ryan",
+   "team": "Milwaukee Bucks",
+   "matchup": "TOR@MIL",
+   "game_date": "12/10/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Gary Trent Jr.",
+   "team": "Milwaukee Bucks",
+   "matchup": "TOR@MIL",
+   "game_date": "12/10/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Adductor soreness",
    "rank": null,
    "watch": false,
    "notable": false
@@ -967,6 +1051,42 @@
    "notable": false
   },
   {
+   "name": "Luke Kennard",
+   "team": "Phoenix Suns",
+   "matchup": "OKC@PHX",
+   "game_date": "12/10/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Cervical Thoracic Soreness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Duop Reath",
+   "team": "Phoenix Suns",
+   "matchup": "OKC@PHX",
+   "game_date": "12/10/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Drew Timme",
+   "team": "Phoenix Suns",
+   "matchup": "OKC@PHX",
+   "game_date": "12/10/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Mark Williams",
    "team": "Phoenix Suns",
    "matchup": "OKC@PHX",
@@ -1039,6 +1159,30 @@
    "notable": true
   },
   {
+   "name": "Draymond Green",
+   "team": "Golden State Warriors",
+   "matchup": "DEN@GSW",
+   "game_date": "12/10/2026",
+   "game_time": "10:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Neck Stiffness / Soreness",
+   "rank": 182,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "De'Anthony Melton",
+   "team": "Golden State Warriors",
+   "matchup": "DEN@GSW",
+   "game_date": "12/10/2026",
+   "game_time": "10:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Low Back Spasms",
+   "rank": 135,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Moses Moody",
    "team": "Golden State Warriors",
    "matchup": "DEN@GSW",
@@ -1056,7 +1200,7 @@
    "matchup": "DEN@GSW",
    "game_date": "12/10/2026",
    "game_time": "10:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Knee Effusion / Swelling",
    "rank": null,
    "watch": false,
@@ -1092,7 +1236,7 @@
    "matchup": "MIN@SAC",
    "game_date": "12/10/2026",
    "game_time": "10:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Left Knee Soreness",
    "rank": null,
    "watch": false,
@@ -1140,7 +1284,7 @@
    "matchup": "MIN@SAC",
    "game_date": "12/10/2026",
    "game_time": "10:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Knee Contusion / Bone Bruise",
    "rank": null,
    "watch": false,
@@ -1272,7 +1416,7 @@
    "matchup": "UTA@LAL",
    "game_date": "12/10/2026",
    "game_time": "10:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Hand Fracture",
    "rank": 62,
    "watch": false,
@@ -1320,7 +1464,7 @@
    "matchup": "UTA@LAL",
    "game_date": "12/10/2026",
    "game_time": "10:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Illness",
    "rank": null,
    "watch": false,
@@ -1334,6 +1478,30 @@
    "game_time": "10:30",
    "status": "Out",
    "reason": "Injury/Illness - Right Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Cam Christie",
+   "team": "LA Clippers",
+   "matchup": "HOU@LAC",
+   "game_date": "12/10/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Nick Martinelli",
+   "team": "LA Clippers",
+   "matchup": "HOU@LAC",
+   "game_date": "12/10/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
    "notable": false
@@ -1356,11 +1524,83 @@
    "matchup": "HOU@LAC",
    "game_date": "12/10/2026",
    "game_time": "10:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Right Toe Injury Management",
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@BOS",
+   "game_date": "12/11/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Ankle Sprain",
+   "rank": 47,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Tobias Harris",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@BOS",
+   "game_date": "12/11/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Calf Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@BOS",
+   "game_date": "12/11/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@BOS",
+   "game_date": "12/11/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Personal Reasons",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jayden Quaintance",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@BOS",
+   "game_date": "12/11/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@BOS",
+   "game_date": "12/11/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Knee Contusion",
+   "rank": 1,
+   "watch": false,
+   "notable": true
   }
  ],
  "teams": [
@@ -1544,14 +1784,7 @@
    "game_time": "08:00",
    "matchup": "SAS@BOS",
    "team": "San Antonio Spurs",
-   "submitted": false
-  },
-  {
-   "game_date": "12/11/2026",
-   "game_time": "08:00",
-   "matchup": "SAS@BOS",
-   "team": "Boston Celtics",
-   "submitted": false
+   "submitted": true
   }
  ]
 }
