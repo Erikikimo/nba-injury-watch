@@ -1,5 +1,22 @@
 [
  {
+  "report": "12/16/26 10:15 PM",
+  "slot": "2026-12-16T22:15:00-05:00",
+  "type": "status",
+  "direction": "downgrade",
+  "name": "Bones Hyland",
+  "team": "Minnesota Timberwolves",
+  "matchup": "LAL@MIN",
+  "game_date": "12/16/2026",
+  "game_time": "09:30",
+  "from": "Questionable",
+  "to": "Out",
+  "reason": "Injury/Illness - Right Shin / Tibia Contusion",
+  "rank": 199,
+  "watch": false,
+  "notable": true
+ },
+ {
   "report": "12/16/26 07:45 PM",
   "slot": "2026-12-16T19:45:00-05:00",
   "type": "status",
@@ -33978,23 +33995,6 @@
   "from": null,
   "to": "Out",
   "reason": "G League - Two-Way",
-  "rank": null,
-  "watch": false,
-  "notable": false
- },
- {
-  "report": "11/22/26 06:00 PM",
-  "slot": "2026-11-22T18:00:00-05:00",
-  "type": "initial",
-  "direction": "downgrade",
-  "name": "Bradley Beal",
-  "team": "LA Clippers",
-  "matchup": "LAC@HOU",
-  "game_date": "11/23/2026",
-  "game_time": "08:30",
-  "from": null,
-  "to": "Out",
-  "reason": "Injury/Illness - Right Knee Injury Management",
   "rank": null,
   "watch": false,
   "notable": false
