@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/18/26 01:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_30PM.pdf",
-  "slot": "2026-12-18T13:30:00-05:00",
-  "fetched_at": "2026-12-18T18:41:50+00:00"
+  "label": "12/18/26 05:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_15PM.pdf",
+  "slot": "2026-12-18T17:15:00-05:00",
+  "fetched_at": "2026-12-18T22:26:53+00:00"
  },
  "players": [
   {
@@ -48,7 +48,7 @@
    "matchup": "GSW@TOR",
    "game_date": "12/18/2026",
    "game_time": "07:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Left Knee Soreness",
    "rank": 135,
    "watch": false,
@@ -1368,7 +1368,7 @@
    "matchup": "PHX@MIL",
    "game_date": "12/18/2026",
    "game_time": "08:00",
-   "status": "Doubtful",
+   "status": "Out",
    "reason": "Injury/Illness - Lumbar Spine Spasm",
    "rank": null,
    "watch": false,
@@ -1416,8 +1416,20 @@
    "matchup": "PHX@MIL",
    "game_date": "12/18/2026",
    "game_time": "08:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Adductor Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Caris LeVert",
+   "team": "Milwaukee Bucks",
+   "matchup": "PHX@MIL",
+   "game_date": "12/18/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Knee Soreness",
    "rank": null,
    "watch": false,
    "notable": false
@@ -1601,6 +1613,174 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Jrue Holiday",
+   "team": "Portland Trail Blazers",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Shoulder Strain",
+   "rank": 73,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Vit Krejci",
+   "team": "Portland Trail Blazers",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Fracture",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Damian Lillard",
+   "team": "Portland Trail Blazers",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Calf Injury Management",
+   "rank": 97,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Shaedon Sharpe",
+   "team": "Portland Trail Blazers",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Meniscus Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "John Tonje",
+   "team": "Portland Trail Blazers",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Hansen Yang",
+   "team": "Portland Trail Blazers",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Chris Youngblood",
+   "team": "Portland Trail Blazers",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Rafael Castro",
+   "team": "Atlanta Hawks",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Questionable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Foot Fracture",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jalen Johnson",
+   "team": "Atlanta Hawks",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Ankle Sprain",
+   "rank": 51,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "CJ McCollum",
+   "team": "Atlanta Hawks",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Calf Strain",
+   "rank": 106,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Asa Newell",
+   "team": "Atlanta Hawks",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Great Toe Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Henri Veesaar",
+   "team": "Atlanta Hawks",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right ACL Repair / Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Aaron Wiggins",
+   "team": "Atlanta Hawks",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
+   "rank": 121,
+   "watch": false,
+   "notable": true
   }
  ],
  "teams": [
@@ -1777,7 +1957,7 @@
    "game_time": "06:00",
    "matchup": "POR@CHA",
    "team": "Portland Trail Blazers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/19/2026",
@@ -1798,7 +1978,7 @@
    "game_time": "07:00",
    "matchup": "ORL@ATL",
    "team": "Atlanta Hawks",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/19/2026",
