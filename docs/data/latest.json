@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/19/26 12:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15PM.pdf",
-  "slot": "2026-12-19T12:15:00-05:00",
-  "fetched_at": "2026-12-19T17:21:34+00:00"
+  "label": "12/19/26 03:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_03_15PM.pdf",
+  "slot": "2026-12-19T15:15:00-05:00",
+  "fetched_at": "2026-12-19T20:21:43+00:00"
  },
  "players": [
   {
@@ -91,12 +91,168 @@
    "notable": false
   },
   {
+   "name": "Michael Ajayi",
+   "team": "Charlotte Hornets",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kylan Boswell",
+   "team": "Charlotte Hornets",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "PJ Hall",
+   "team": "Charlotte Hornets",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kon Knueppel",
+   "team": "Charlotte Hornets",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Liam McNeeley",
+   "team": "Charlotte Hornets",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Brandon Miller",
+   "team": "Charlotte Hornets",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Probable",
+   "reason": "Injury/Illness - Concussion-like symptoms",
+   "rank": 137,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Hannes Steinbach",
+   "team": "Charlotte Hornets",
+   "matchup": "POR@CHA",
+   "game_date": "12/19/2026",
+   "game_time": "06:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Paolo Banchero",
+   "team": "Orlando Magic",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right High Ankle Sprain",
+   "rank": 60,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "team": "Orlando Magic",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": 64,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jonathan Isaac",
+   "team": "Orlando Magic",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Izaiyah Nelson",
+   "team": "Orlando Magic",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle injury recovery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Noah Penda",
+   "team": "Orlando Magic",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Partially torn hamstring",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Franz Wagner",
+   "team": "Orlando Magic",
+   "matchup": "ORL@ATL",
+   "game_date": "12/19/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": 31,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Rafael Castro",
    "team": "Atlanta Hawks",
    "matchup": "ORL@ATL",
    "game_date": "12/19/2026",
    "game_time": "07:00",
-   "status": "Questionable",
+   "status": "Doubtful",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -175,12 +331,132 @@
    "notable": true
   },
   {
+   "name": "Tobe Awaka",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Noa Essengue",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Pelvic Contusion",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Josh Giddey",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Probable",
+   "reason": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+   "rank": 197,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Tre Jones",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Illness",
+   "rank": 166,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Drew Peterson",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Norman Powell",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Illness",
+   "rank": 128,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jaylin Sellers",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jalen Smith",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Doubtful",
+   "reason": "Injury/Illness - Left Calf Tightness / Soreness",
+   "rank": 36,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Patrick Williams",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Probable",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Caleb Wilson",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Metacarpal Fracture",
+   "rank": 83,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Tarik Biberovic",
    "team": "Dallas Mavericks",
    "matchup": "CHI@DAL",
    "game_date": "12/19/2026",
    "game_time": "08:00",
-   "status": "Doubtful",
+   "status": "Out",
    "reason": "Injury/Illness - Right Heel Bursitis",
    "rank": null,
    "watch": false,
@@ -192,7 +468,7 @@
    "matchup": "CHI@DAL",
    "game_date": "12/19/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Doubtful",
    "reason": "Injury/Illness - Right Knee Sprain",
    "rank": null,
    "watch": false,
@@ -221,6 +497,18 @@
    "rank": 20,
    "watch": false,
    "notable": true
+  },
+  {
+   "name": "Tobi Lawal",
+   "team": "Dallas Mavericks",
+   "matchup": "CHI@DAL",
+   "game_date": "12/19/2026",
+   "game_time": "08:00",
+   "status": "Doubtful",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
   },
   {
    "name": "Dereck Lively II",
@@ -259,6 +547,66 @@
    "notable": true
   },
   {
+   "name": "Luka Doncic",
+   "team": "Los Angeles Lakers",
+   "matchup": "LAL@DEN",
+   "game_date": "12/19/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Calf Contusion",
+   "rank": 2,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Quentin Grimes",
+   "team": "Los Angeles Lakers",
+   "matchup": "LAL@DEN",
+   "game_date": "12/19/2026",
+   "game_time": "09:00",
+   "status": "Available",
+   "reason": "Injury/Illness - Right Finger Splint",
+   "rank": 170,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Bronny James",
+   "team": "Los Angeles Lakers",
+   "matchup": "LAL@DEN",
+   "game_date": "12/19/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Illness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Adou Thiero",
+   "team": "Los Angeles Lakers",
+   "matchup": "LAL@DEN",
+   "game_date": "12/19/2026",
+   "game_time": "09:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Orbital Contusion",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Matisse Thybulle",
+   "team": "Los Angeles Lakers",
+   "matchup": "LAL@DEN",
+   "game_date": "12/19/2026",
+   "game_time": "09:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
+   "rank": 74,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Trevon Brazile",
    "team": "Denver Nuggets",
    "matchup": "LAL@DEN",
@@ -276,7 +624,7 @@
    "matchup": "LAL@DEN",
    "game_date": "12/19/2026",
    "game_time": "09:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Trade Pending",
    "rank": 96,
    "watch": false,
@@ -288,11 +636,35 @@
    "matchup": "LAL@DEN",
    "game_date": "12/19/2026",
    "game_time": "09:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Trade Pending",
    "rank": 192,
    "watch": false,
    "notable": true
+  },
+  {
+   "name": "DaRon Holmes II",
+   "team": "Denver Nuggets",
+   "matchup": "LAL@DEN",
+   "game_date": "12/19/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Bryce Hopkins",
+   "team": "Denver Nuggets",
+   "matchup": "LAL@DEN",
+   "game_date": "12/19/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
   },
   {
    "name": "Derrick Jones Jr.",
@@ -300,7 +672,7 @@
    "matchup": "LAL@DEN",
    "game_date": "12/19/2026",
    "game_time": "09:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Trade Pending",
    "rank": 141,
    "watch": false,
@@ -332,14 +704,14 @@
    "game_time": "06:00",
    "matchup": "POR@CHA",
    "team": "Charlotte Hornets",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/19/2026",
    "game_time": "07:00",
    "matchup": "ORL@ATL",
    "team": "Orlando Magic",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/19/2026",
@@ -353,7 +725,7 @@
    "game_time": "08:00",
    "matchup": "CHI@DAL",
    "team": "Chicago Bulls",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/19/2026",
@@ -367,7 +739,7 @@
    "game_time": "09:00",
    "matchup": "LAL@DEN",
    "team": "Los Angeles Lakers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/19/2026",
