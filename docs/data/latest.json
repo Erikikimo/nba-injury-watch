@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/20/26 08:30 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_08_30AM.pdf",
-  "slot": "2026-12-20T08:30:00-05:00",
-  "fetched_at": "2026-12-20T13:35:40+00:00"
+  "label": "12/20/26 12:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_45PM.pdf",
+  "slot": "2026-12-20T12:45:00-05:00",
+  "fetched_at": "2026-12-20T17:55:18+00:00"
  },
  "players": [
   {
@@ -348,7 +348,7 @@
    "matchup": "PHX@MEM",
    "game_date": "12/20/2026",
    "game_time": "04:00",
-   "status": "Doubtful",
+   "status": "Out",
    "reason": "Injury/Illness - Right Medial Ankle Sprain",
    "rank": 43,
    "watch": false,
@@ -504,7 +504,7 @@
    "matchup": "SAC@MIA",
    "game_date": "12/20/2026",
    "game_time": "06:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Bilateral Hamstring Soreness",
    "rank": 21,
    "watch": false,
@@ -516,7 +516,7 @@
    "matchup": "SAC@MIA",
    "game_date": "12/20/2026",
    "game_time": "06:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Personal Reasons",
    "rank": 186,
    "watch": false,
