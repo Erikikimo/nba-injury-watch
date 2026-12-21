@@ -1,5 +1,149 @@
 [
  {
+  "label": "12/21/26 04:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_30PM.pdf",
+  "slot": "2026-12-21T16:30:00-05:00",
+  "players": 114,
+  "unsubmitted": 5,
+  "changes": 6,
+  "notable_changes": 3
+ },
+ {
+  "label": "12/21/26 04:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_15PM.pdf",
+  "slot": "2026-12-21T16:15:00-05:00",
+  "players": 109,
+  "unsubmitted": 6,
+  "changes": 0,
+  "notable_changes": 0
+ },
+ {
+  "label": "12/21/26 04:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_00PM.pdf",
+  "slot": "2026-12-21T16:00:00-05:00",
+  "players": 109,
+  "unsubmitted": 6,
+  "changes": 8,
+  "notable_changes": 2
+ },
+ {
+  "label": "12/21/26 03:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_45PM.pdf",
+  "slot": "2026-12-21T15:45:00-05:00",
+  "players": 103,
+  "unsubmitted": 7,
+  "changes": 0,
+  "notable_changes": 0
+ },
+ {
+  "label": "12/21/26 03:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf",
+  "slot": "2026-12-21T15:30:00-05:00",
+  "players": 103,
+  "unsubmitted": 7,
+  "changes": 5,
+  "notable_changes": 2
+ },
+ {
+  "label": "12/21/26 03:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_15PM.pdf",
+  "slot": "2026-12-21T15:15:00-05:00",
+  "players": 99,
+  "unsubmitted": 8,
+  "changes": 0,
+  "notable_changes": 0
+ },
+ {
+  "label": "12/21/26 03:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_00PM.pdf",
+  "slot": "2026-12-21T15:00:00-05:00",
+  "players": 99,
+  "unsubmitted": 8,
+  "changes": 0,
+  "notable_changes": 0
+ },
+ {
+  "label": "12/21/26 02:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_45PM.pdf",
+  "slot": "2026-12-21T14:45:00-05:00",
+  "players": 99,
+  "unsubmitted": 8,
+  "changes": 0,
+  "notable_changes": 0
+ },
+ {
+  "label": "12/21/26 02:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_30PM.pdf",
+  "slot": "2026-12-21T14:30:00-05:00",
+  "players": 99,
+  "unsubmitted": 8,
+  "changes": 0,
+  "notable_changes": 0
+ },
+ {
+  "label": "12/21/26 02:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
+  "slot": "2026-12-21T14:15:00-05:00",
+  "players": 99,
+  "unsubmitted": 8,
+  "changes": 19,
+  "notable_changes": 7
+ },
+ {
+  "label": "12/21/26 02:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_00PM.pdf",
+  "slot": "2026-12-21T14:00:00-05:00",
+  "players": 83,
+  "unsubmitted": 11,
+  "changes": 0,
+  "notable_changes": 0
+ },
+ {
+  "label": "12/21/26 01:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_45PM.pdf",
+  "slot": "2026-12-21T13:45:00-05:00",
+  "players": 83,
+  "unsubmitted": 11,
+  "changes": 0,
+  "notable_changes": 0
+ },
+ {
+  "label": "12/21/26 01:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_30PM.pdf",
+  "slot": "2026-12-21T13:30:00-05:00",
+  "players": 83,
+  "unsubmitted": 11,
+  "changes": 1,
+  "notable_changes": 1
+ },
+ {
+  "label": "12/21/26 01:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_15PM.pdf",
+  "slot": "2026-12-21T13:15:00-05:00",
+  "players": 83,
+  "unsubmitted": 11,
+  "changes": 17,
+  "notable_changes": 4
+ },
+ {
+  "label": "12/21/26 01:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_00PM.pdf",
+  "slot": "2026-12-21T13:00:00-05:00",
+  "players": 68,
+  "unsubmitted": 13,
+  "changes": 12,
+  "notable_changes": 4
+ },
+ {
+  "label": "12/21/26 12:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_45PM.pdf",
+  "slot": "2026-12-21T12:45:00-05:00",
+  "players": 58,
+  "unsubmitted": 15,
+  "changes": 13,
+  "notable_changes": 2
+ },
+ {
   "label": "12/21/26 08:00 AM",
   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_00AM.pdf",
   "slot": "2026-12-21T08:00:00-05:00",
@@ -4352,150 +4496,6 @@
   "slot": "2026-12-11T15:30:00-05:00",
   "players": 22,
   "unsubmitted": 13,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 03:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_15PM.pdf",
-  "slot": "2026-12-11T15:15:00-05:00",
-  "players": 22,
-  "unsubmitted": 13,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 03:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_03_00PM.pdf",
-  "slot": "2026-12-11T15:00:00-05:00",
-  "players": 22,
-  "unsubmitted": 13,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 02:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_02_45PM.pdf",
-  "slot": "2026-12-11T14:45:00-05:00",
-  "players": 22,
-  "unsubmitted": 13,
-  "changes": 12,
-  "notable_changes": 2
- },
- {
-  "label": "12/11/26 02:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_02_30PM.pdf",
-  "slot": "2026-12-11T14:30:00-05:00",
-  "players": 12,
-  "unsubmitted": 15,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 02:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_02_15PM.pdf",
-  "slot": "2026-12-11T14:15:00-05:00",
-  "players": 12,
-  "unsubmitted": 15,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 02:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_02_00PM.pdf",
-  "slot": "2026-12-11T14:00:00-05:00",
-  "players": 12,
-  "unsubmitted": 15,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 01:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_45PM.pdf",
-  "slot": "2026-12-11T13:45:00-05:00",
-  "players": 12,
-  "unsubmitted": 15,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 01:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_30PM.pdf",
-  "slot": "2026-12-11T13:30:00-05:00",
-  "players": 12,
-  "unsubmitted": 15,
-  "changes": 7,
-  "notable_changes": 5
- },
- {
-  "label": "12/11/26 01:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_15PM.pdf",
-  "slot": "2026-12-11T13:15:00-05:00",
-  "players": 6,
-  "unsubmitted": 16,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 01:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_00PM.pdf",
-  "slot": "2026-12-11T13:00:00-05:00",
-  "players": 6,
-  "unsubmitted": 16,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 12:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_12_45PM.pdf",
-  "slot": "2026-12-11T12:45:00-05:00",
-  "players": 6,
-  "unsubmitted": 16,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 12:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_12_30PM.pdf",
-  "slot": "2026-12-11T12:30:00-05:00",
-  "players": 6,
-  "unsubmitted": 16,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/11/26 12:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_12_15PM.pdf",
-  "slot": "2026-12-11T12:15:00-05:00",
-  "players": 6,
-  "unsubmitted": 16,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/10/26 11:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_11_15PM.pdf",
-  "slot": "2026-12-10T23:15:00-05:00",
-  "players": 133,
-  "unsubmitted": 0,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/10/26 11:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_11_00PM.pdf",
-  "slot": "2026-12-10T23:00:00-05:00",
-  "players": 133,
-  "unsubmitted": 0,
-  "changes": 0,
-  "notable_changes": 0
- },
- {
-  "label": "12/10/26 10:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_45PM.pdf",
-  "slot": "2026-12-10T22:45:00-05:00",
-  "players": 133,
-  "unsubmitted": 0,
   "changes": 0,
   "notable_changes": 0
  }
