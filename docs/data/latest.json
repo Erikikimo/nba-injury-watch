@@ -1,11 +1,24 @@
 {
  "report": {
-  "label": "12/24/26 09:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_09_45AM.pdf",
-  "slot": "2026-12-24T09:45:00-05:00",
-  "fetched_at": "2026-12-24T14:53:38+00:00"
+  "label": "12/24/26 03:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_03_15PM.pdf",
+  "slot": "2026-12-24T15:15:00-05:00",
+  "fetched_at": "2026-12-24T20:20:31+00:00"
  },
- "players": [],
+ "players": [
+  {
+   "name": "Amari Williams",
+   "team": "Boston Celtics",
+   "matchup": "MIA@BOS",
+   "game_date": "12/25/2026",
+   "game_time": "02:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Wisdom Teeth Extraction",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  }
+ ],
  "teams": [
   {
    "game_date": "12/25/2026",
@@ -19,7 +32,7 @@
    "game_time": "02:30",
    "matchup": "MIA@BOS",
    "team": "Boston Celtics",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/25/2026",
