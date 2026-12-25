@@ -1,11 +1,23 @@
 {
  "report": {
-  "label": "12/24/26 03:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_03_15PM.pdf",
-  "slot": "2026-12-24T15:15:00-05:00",
-  "fetched_at": "2026-12-24T20:20:31+00:00"
+  "label": "12/24/26 07:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_07_15PM.pdf",
+  "slot": "2026-12-24T19:15:00-05:00",
+  "fetched_at": "2026-12-25T00:23:02+00:00"
  },
  "players": [
+  {
+   "name": "Andrew Wiggins",
+   "team": "Miami Heat",
+   "matchup": "MIA@BOS",
+   "game_date": "12/25/2026",
+   "game_time": "02:30",
+   "status": "Available",
+   "reason": "Injury/Illness - Low Back Spasms",
+   "rank": 186,
+   "watch": false,
+   "notable": true
+  },
   {
    "name": "Amari Williams",
    "team": "Boston Celtics",
@@ -17,6 +29,234 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Chet Holmgren",
+   "team": "Oklahoma City Thunder",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee/ Injury Recovery",
+   "rank": 11,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Ajay Mitchell",
+   "team": "Oklahoma City Thunder",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee/ Torn ACL-MCL",
+   "rank": 84,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Thomas Sorber",
+   "team": "Oklahoma City Thunder",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Cason Wallace",
+   "team": "Oklahoma City Thunder",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Shoulder Surgery",
+   "rank": 164,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jalen Williams",
+   "team": "Oklahoma City Thunder",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Surgery",
+   "rank": 153,
+   "watch": true,
+   "notable": true
+  },
+  {
+   "name": "Jaylin Williams",
+   "team": "Oklahoma City Thunder",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Illness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Joan Beringer",
+   "team": "Minnesota Timberwolves",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Donte DiVincenzo",
+   "team": "Minnesota Timberwolves",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Anthony Edwards",
+   "team": "Minnesota Timberwolves",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Arthroscopy",
+   "rank": 7,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Bones Hyland",
+   "team": "Minnesota Timberwolves",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Ankle Sprain",
+   "rank": 199,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jonathan Kuminga",
+   "team": "Minnesota Timberwolves",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Foot / Heel Injury Management",
+   "rank": 140,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Terrence Shannon Jr",
+   "team": "Minnesota Timberwolves",
+   "matchup": "OKC@MIN",
+   "game_date": "12/25/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Wrist Contusion",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "De'Aaron Fox",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@NYK",
+   "game_date": "12/25/2026",
+   "game_time": "12:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": 110,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@NYK",
+   "game_date": "12/25/2026",
+   "game_time": "12:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jayden Quaintance",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@NYK",
+   "game_date": "12/25/2026",
+   "game_time": "12:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jordan Clarkson",
+   "team": "New York Knicks",
+   "matchup": "SAS@NYK",
+   "game_date": "12/25/2026",
+   "game_time": "12:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Plantar Fasciitis",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Mohamed Diawara",
+   "team": "New York Knicks",
+   "matchup": "SAS@NYK",
+   "game_date": "12/25/2026",
+   "game_time": "12:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Calf Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Miles McBride",
+   "team": "New York Knicks",
+   "matchup": "SAS@NYK",
+   "game_date": "12/25/2026",
+   "game_time": "12:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Athletic Pubalgia",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Landry Shamet",
+   "team": "New York Knicks",
+   "matchup": "SAS@NYK",
+   "game_date": "12/25/2026",
+   "game_time": "12:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Calf Strain",
+   "rank": 198,
+   "watch": false,
+   "notable": true
   }
  ],
  "teams": [
@@ -25,7 +265,7 @@
    "game_time": "02:30",
    "matchup": "MIA@BOS",
    "team": "Miami Heat",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/25/2026",
@@ -53,14 +293,14 @@
    "game_time": "08:00",
    "matchup": "OKC@MIN",
    "team": "Oklahoma City Thunder",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/25/2026",
    "game_time": "08:00",
    "matchup": "OKC@MIN",
    "team": "Minnesota Timberwolves",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/25/2026",
@@ -81,14 +321,14 @@
    "game_time": "12:00",
    "matchup": "SAS@NYK",
    "team": "San Antonio Spurs",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/25/2026",
    "game_time": "12:00",
    "matchup": "SAS@NYK",
    "team": "New York Knicks",
-   "submitted": false
+   "submitted": true
   }
  ]
 }
