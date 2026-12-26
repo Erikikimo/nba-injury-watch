@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/25/26 06:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_30PM.pdf",
-  "slot": "2026-12-25T18:30:00-05:00",
-  "fetched_at": "2026-12-25T23:35:53+00:00"
+  "label": "12/25/26 10:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_10_15PM.pdf",
+  "slot": "2026-12-25T22:15:00-05:00",
+  "fetched_at": "2026-12-26T03:19:53+00:00"
  },
  "players": [
   {
@@ -324,7 +324,7 @@
    "matchup": "DEN@GSW",
    "game_date": "12/25/2026",
    "game_time": "10:30",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Elbow Injury Management",
    "rank": 4,
    "watch": true,
@@ -336,7 +336,7 @@
    "matchup": "DEN@GSW",
    "game_date": "12/25/2026",
    "game_time": "10:30",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Abdominal Injury Management",
    "rank": 182,
    "watch": false,
@@ -711,6 +711,126 @@
    "status": "Out",
    "reason": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
    "rank": 121,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Tyrese Haliburton",
+   "team": "Indiana Pacers",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Hamstring Strain",
+   "rank": 5,
+   "watch": true,
+   "notable": true
+  },
+  {
+   "name": "Quenton Jackson",
+   "team": "Indiana Pacers",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)",
+   "rank": 129,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Ben Sheppard",
+   "team": "Indiana Pacers",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Meniscus Tear",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jonas Aidoo",
+   "team": "Utah Jazz",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kobe Bufkin",
+   "team": "Utah Jazz",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Josh Green",
+   "team": "Utah Jazz",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Ankle Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Harrison Ingram",
+   "team": "Utah Jazz",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Lauri Markkanen",
+   "team": "Utah Jazz",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Calf Contusion",
+   "rank": 62,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jusuf Nurkic",
+   "team": "Utah Jazz",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Foot injury management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Darryn Peterson",
+   "team": "Utah Jazz",
+   "matchup": "IND@UTA",
+   "game_date": "12/26/2026",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Adductor Strain",
+   "rank": 87,
    "watch": false,
    "notable": true
   },
@@ -1241,6 +1361,114 @@
    "rank": 115,
    "watch": false,
    "notable": true
+  },
+  {
+   "name": "GG Jackson",
+   "team": "Memphis Grizzlies",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left 5th Metatarsal Fracture",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Ty Jerome",
+   "team": "Memphis Grizzlies",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": 34,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Karim Lopez",
+   "team": "Memphis Grizzlies",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Quinten Post",
+   "team": "Memphis Grizzlies",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Richie Saunders",
+   "team": "Memphis Grizzlies",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Bradley Beal",
+   "team": "LA Clippers",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Darius Garland",
+   "team": "LA Clippers",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": 125,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Isaiah Jackson",
+   "team": "LA Clippers",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Illness",
+   "rank": 149,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jordan Miller",
+   "team": "LA Clippers",
+   "matchup": "MEM@LAC",
+   "game_date": "12/26/2026",
+   "game_time": "10:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Rotator Cuff Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
   }
  ],
  "teams": [
@@ -1347,14 +1575,14 @@
    "game_time": "05:00",
    "matchup": "IND@UTA",
    "team": "Indiana Pacers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/26/2026",
    "game_time": "05:00",
    "matchup": "IND@UTA",
    "team": "Utah Jazz",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/26/2026",
@@ -1417,14 +1645,14 @@
    "game_time": "10:30",
    "matchup": "MEM@LAC",
    "team": "Memphis Grizzlies",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/26/2026",
    "game_time": "10:30",
    "matchup": "MEM@LAC",
    "team": "LA Clippers",
-   "submitted": false
+   "submitted": true
   }
  ]
 }
