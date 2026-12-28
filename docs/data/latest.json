@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/28/26 02:00 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_02_00AM.pdf",
-  "slot": "2026-12-28T02:00:00-05:00",
-  "fetched_at": "2026-12-28T07:09:58+00:00"
+  "label": "12/28/26 12:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_12_30PM.pdf",
+  "slot": "2026-12-28T12:30:00-05:00",
+  "fetched_at": "2026-12-28T17:42:17+00:00"
  },
  "players": [
   {
@@ -74,6 +74,18 @@
    "game_time": "07:30",
    "status": "Questionable",
    "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Nate Bittle",
+   "team": "Toronto Raptors",
+   "matchup": "NOP@TOR",
+   "game_date": "12/28/2026",
+   "game_time": "07:30",
+   "status": "Probable",
+   "reason": "Injury/Illness - Right Shin / Tibia Inflammation",
    "rank": null,
    "watch": false,
    "notable": false

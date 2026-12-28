@@ -1,5 +1,22 @@
 [
  {
+  "report": "12/28/26 12:00 PM",
+  "slot": "2026-12-28T12:00:00-05:00",
+  "type": "added",
+  "direction": null,
+  "name": "Nate Bittle",
+  "team": "Toronto Raptors",
+  "matchup": "NOP@TOR",
+  "game_date": "12/28/2026",
+  "game_time": "07:30",
+  "from": null,
+  "to": "Probable",
+  "reason": "Injury/Illness - Right Shin / Tibia Inflammation",
+  "rank": null,
+  "watch": false,
+  "notable": false
+ },
+ {
   "report": "12/27/26 10:15 PM",
   "slot": "2026-12-27T22:15:00-05:00",
   "type": "status",
@@ -33978,23 +33995,6 @@
   "from": null,
   "to": "Out",
   "reason": "G League - Two-Way",
-  "rank": null,
-  "watch": false,
-  "notable": false
- },
- {
-  "report": "12/10/26 02:15 AM",
-  "slot": "2026-12-10T02:15:00-05:00",
-  "type": "initial",
-  "direction": "downgrade",
-  "name": "Ben Simmons",
-  "team": "Sacramento Kings",
-  "matchup": "MIN@SAC",
-  "game_date": "12/10/2026",
-  "game_time": "10:00",
-  "from": null,
-  "to": "Out",
-  "reason": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
   "rank": null,
   "watch": false,
   "notable": false
