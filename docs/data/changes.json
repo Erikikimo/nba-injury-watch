@@ -1,5 +1,22 @@
 [
  {
+  "report": "12/28/26 11:30 PM",
+  "slot": "2026-12-28T23:30:00-05:00",
+  "type": "status",
+  "direction": "downgrade",
+  "name": "Rui Hachimura",
+  "team": "Denver Nuggets",
+  "matchup": "MIN@DEN",
+  "game_date": "12/28/2026",
+  "game_time": "10:30",
+  "from": "Doubtful",
+  "to": "Out",
+  "reason": "Injury/Illness - Illness",
+  "rank": 192,
+  "watch": false,
+  "notable": true
+ },
+ {
   "report": "12/28/26 08:00 PM",
   "slot": "2026-12-28T20:00:00-05:00",
   "type": "team_submitted",
@@ -33978,23 +33995,6 @@
   "from": null,
   "to": null,
   "reason": null,
-  "rank": null,
-  "watch": false,
-  "notable": false
- },
- {
-  "report": "12/12/26 02:15 AM",
-  "slot": "2026-12-12T02:15:00-05:00",
-  "type": "initial",
-  "direction": "downgrade",
-  "name": "Hansen Yang",
-  "team": "Portland Trail Blazers",
-  "matchup": "ATL@POR",
-  "game_date": "12/12/2026",
-  "game_time": "10:00",
-  "from": null,
-  "to": "Questionable",
-  "reason": "Injury/Illness - Left Ankle Sprain",
   "rank": null,
   "watch": false,
   "notable": false
