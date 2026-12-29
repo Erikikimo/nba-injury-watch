@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/29/26 03:15 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_03_15AM.pdf",
-  "slot": "2026-12-29T03:15:00-05:00",
-  "fetched_at": "2026-12-29T08:23:45+00:00"
+  "label": "12/29/26 11:30 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_11_30AM.pdf",
+  "slot": "2026-12-29T11:30:00-05:00",
+  "fetched_at": "2026-12-29T16:39:21+00:00"
  },
  "players": [
   {
@@ -24,11 +24,23 @@
    "matchup": "CHI@ATL",
    "game_date": "12/29/2026",
    "game_time": "07:00",
-   "status": "Questionable",
+   "status": "Probable",
    "reason": "Injury/Illness - Left Midfoot Sprain",
    "rank": 142,
    "watch": false,
    "notable": true
+  },
+  {
+   "name": "Zach Collins",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@ATL",
+   "game_date": "12/29/2026",
+   "game_time": "07:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Illness",
+   "rank": null,
+   "watch": false,
+   "notable": false
   },
   {
    "name": "Jaylin Sellers",
@@ -53,6 +65,18 @@
    "rank": 36,
    "watch": false,
    "notable": true
+  },
+  {
+   "name": "Dailyn Swain",
+   "team": "Chicago Bulls",
+   "matchup": "CHI@ATL",
+   "game_date": "12/29/2026",
+   "game_time": "07:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
   },
   {
    "name": "Rafael Castro",
