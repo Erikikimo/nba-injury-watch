@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/30/26 04:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_45AM.pdf",
-  "slot": "2026-12-30T04:45:00-05:00",
-  "fetched_at": "2026-12-30T09:58:55+00:00"
+  "label": "12/30/26 12:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_15PM.pdf",
+  "slot": "2026-12-30T12:15:00-05:00",
+  "fetched_at": "2026-12-30T17:28:50+00:00"
  },
  "players": [
   {
@@ -12,7 +12,7 @@
    "matchup": "NOP@DET",
    "game_date": "12/30/2026",
    "game_time": "07:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Illness",
    "rank": 88,
    "watch": false,
@@ -53,6 +53,18 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "team": "New Orleans Pelicans",
+   "matchup": "NOP@DET",
+   "game_date": "12/30/2026",
+   "game_time": "07:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Illness",
+   "rank": 56,
+   "watch": false,
+   "notable": true
   },
   {
    "name": "Julian Reese",
@@ -247,6 +259,18 @@
    "notable": false
   },
   {
+   "name": "Tyreke Key",
+   "team": "Toronto Raptors",
+   "matchup": "WAS@TOR",
+   "game_date": "12/30/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "matchup": "WAS@TOR",
@@ -269,6 +293,18 @@
    "rank": 67,
    "watch": false,
    "notable": true
+  },
+  {
+   "name": "Malachi Smith",
+   "team": "Toronto Raptors",
+   "matchup": "WAS@TOR",
+   "game_date": "12/30/2026",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
   },
   {
    "name": "Devin Carter",
@@ -312,7 +348,7 @@
    "matchup": "NYK@UTA",
    "game_date": "12/30/2026",
    "game_time": "09:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Calf Strain",
    "rank": 198,
    "watch": false,
