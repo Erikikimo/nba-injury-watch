@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/30/26 12:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_15PM.pdf",
-  "slot": "2026-12-30T12:15:00-05:00",
-  "fetched_at": "2026-12-30T17:28:50+00:00"
+  "label": "12/30/26 05:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf",
+  "slot": "2026-12-30T17:45:00-05:00",
+  "fetched_at": "2026-12-30T22:52:56+00:00"
  },
  "players": [
   {
@@ -60,7 +60,7 @@
    "matchup": "NOP@DET",
    "game_date": "12/30/2026",
    "game_time": "07:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Illness",
    "rank": 56,
    "watch": false,
@@ -180,8 +180,8 @@
    "matchup": "WAS@TOR",
    "game_date": "12/30/2026",
    "game_time": "07:30",
-   "status": "Questionable",
-   "reason": "Injury/Illness - Right Groin Soreness",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Groin Strain",
    "rank": 69,
    "watch": false,
    "notable": true
@@ -192,7 +192,7 @@
    "matchup": "WAS@TOR",
    "game_date": "12/30/2026",
    "game_time": "07:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Migraine",
    "rank": null,
    "watch": false,
@@ -264,7 +264,7 @@
    "matchup": "WAS@TOR",
    "game_date": "12/30/2026",
    "game_time": "07:30",
-   "status": "Out",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -300,7 +300,7 @@
    "matchup": "WAS@TOR",
    "game_date": "12/30/2026",
    "game_time": "07:30",
-   "status": "Out",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -312,8 +312,80 @@
    "matchup": "BOS@CHI",
    "game_date": "12/30/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Right Wrist Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Tobe Awaka",
+   "team": "Chicago Bulls",
+   "matchup": "BOS@CHI",
+   "game_date": "12/30/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Nic Claxton",
+   "team": "Chicago Bulls",
+   "matchup": "BOS@CHI",
+   "game_date": "12/30/2026",
+   "game_time": "08:00",
+   "status": "Available",
+   "reason": "Injury/Illness - Left Midfoot Sprain",
+   "rank": 142,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Zach Collins",
+   "team": "Chicago Bulls",
+   "matchup": "BOS@CHI",
+   "game_date": "12/30/2026",
+   "game_time": "08:00",
+   "status": "Available",
+   "reason": "-",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jaylin Sellers",
+   "team": "Chicago Bulls",
+   "matchup": "BOS@CHI",
+   "game_date": "12/30/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jalen Smith",
+   "team": "Chicago Bulls",
+   "matchup": "BOS@CHI",
+   "game_date": "12/30/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Calf Strain",
+   "rank": 36,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Dailyn Swain",
+   "team": "Chicago Bulls",
+   "matchup": "BOS@CHI",
+   "game_date": "12/30/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
    "rank": null,
    "watch": false,
    "notable": false
@@ -379,6 +451,18 @@
    "notable": false
   },
   {
+   "name": "Jaxson Hayes",
+   "team": "Utah Jazz",
+   "matchup": "NYK@UTA",
+   "game_date": "12/30/2026",
+   "game_time": "09:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Knee Tendinitis",
+   "rank": 103,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Chucky Hepburn",
    "team": "Utah Jazz",
    "matchup": "NYK@UTA",
@@ -427,6 +511,42 @@
    "notable": true
   },
   {
+   "name": "Joel Embiid",
+   "team": "Philadelphia 76ers",
+   "matchup": "PHI@PHX",
+   "game_date": "12/30/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain/Bone Bruise Injury Management",
+   "rank": 52,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Ariel Hukporti",
+   "team": "Philadelphia 76ers",
+   "matchup": "PHI@PHX",
+   "game_date": "12/30/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "matchup": "PHI@PHX",
+   "game_date": "12/30/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Low Back/Sciatica Management",
+   "rank": 61,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Dillon Brooks",
    "team": "Phoenix Suns",
    "matchup": "PHI@PHX",
@@ -461,6 +581,66 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Kevin Durant",
+   "team": "Houston Rockets",
+   "matchup": "HOU@GSW",
+   "game_date": "12/30/2026",
+   "game_time": "10:00",
+   "status": "Out",
+   "reason": "Rest",
+   "rank": 44,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Tari Eason",
+   "team": "Houston Rockets",
+   "matchup": "HOU@GSW",
+   "game_date": "12/30/2026",
+   "game_time": "10:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left IT Band Tightness",
+   "rank": 123,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Julian Phillips",
+   "team": "Houston Rockets",
+   "matchup": "HOU@GSW",
+   "game_date": "12/30/2026",
+   "game_time": "10:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Alperen Sengun",
+   "team": "Houston Rockets",
+   "matchup": "HOU@GSW",
+   "game_date": "12/30/2026",
+   "game_time": "10:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Hand Sprain",
+   "rank": 16,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Fred VanVleet",
+   "team": "Houston Rockets",
+   "matchup": "HOU@GSW",
+   "game_date": "12/30/2026",
+   "game_time": "10:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Injury Management",
+   "rank": 63,
+   "watch": false,
+   "notable": true
   },
   {
    "name": "Jimmy Butler III",
@@ -523,6 +703,18 @@
    "notable": false
   },
   {
+   "name": "Gary Payton II",
+   "team": "Golden State Warriors",
+   "matchup": "HOU@GSW",
+   "game_date": "12/30/2026",
+   "game_time": "10:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Knee Effusion / Swelling",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Kristaps Porzingis",
    "team": "Golden State Warriors",
    "matchup": "HOU@GSW",
@@ -542,6 +734,642 @@
    "game_time": "10:00",
    "status": "Questionable",
    "reason": "Injury/Illness - Left Low Back Soreness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "De'Aaron Fox",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": 110,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jayden Quaintance",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Michael Ajayi",
+   "team": "Charlotte Hornets",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "PJ Hall",
+   "team": "Charlotte Hornets",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kon Knueppel",
+   "team": "Charlotte Hornets",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Coby White",
+   "team": "Charlotte Hornets",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Groin Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Bradley Beal",
+   "team": "LA Clippers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Darius Garland",
+   "team": "LA Clippers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": 125,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Nick Martinelli",
+   "team": "LA Clippers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Baba Miller",
+   "team": "LA Clippers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Foot Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jordan Miller",
+   "team": "LA Clippers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Rotator Cuff Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Keaton Wagler",
+   "team": "LA Clippers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Shoulder Soreness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Zack Austin",
+   "team": "Cleveland Cavaliers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Norchad Omier",
+   "team": "Cleveland Cavaliers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Nae'Qwan Tomlin",
+   "team": "Cleveland Cavaliers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Low Back Stress Reaction",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jaylon Tyson",
+   "team": "Cleveland Cavaliers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Ankle Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Ernest Udeh Jr.",
+   "team": "Cleveland Cavaliers",
+   "matchup": "LAC@CLE",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jaime Jaquez Jr.",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Synovitis",
+   "rank": 179,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Kam Jones",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kyle Kuzma",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right External oblique muscle strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Ryan Rollins",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Lumbar spine spasm",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Myles Turner",
+   "team": "Milwaukee Bucks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right MCL Sprain",
+   "rank": 104,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Rafael Castro",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Questionable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "RayJ Dennis",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Questionable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Foot Fracture",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jalen Johnson",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": 51,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Asa Newell",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Great Toe Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Henri Veesaar",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right ACL Repair / Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Aaron Wiggins",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
+   "rank": 121,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jalen Wilson",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Questionable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Paolo Banchero",
+   "team": "Orlando Magic",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right High Ankle Sprain",
+   "rank": 60,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Goga Bitadze",
+   "team": "Orlando Magic",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left ruptured pectoral tendon",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jonathan Isaac",
+   "team": "Orlando Magic",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Izaiyah Nelson",
+   "team": "Orlando Magic",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left ankle injury recovery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Noah Penda",
+   "team": "Orlando Magic",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right partially torn hamstring",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Franz Wagner",
+   "team": "Orlando Magic",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": 31,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Tyrese Haliburton",
+   "team": "Indiana Pacers",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Hamstring Strain",
+   "rank": 5,
+   "watch": true,
+   "notable": true
+  },
+  {
+   "name": "Quenton Jackson",
+   "team": "Indiana Pacers",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)",
+   "rank": 129,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "T.J. McConnell",
+   "team": "Indiana Pacers",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Hamstring Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Ben Sheppard",
+   "team": "Indiana Pacers",
+   "matchup": "ORL@IND",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Meniscus Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Trevon Brazile",
+   "team": "Denver Nuggets",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Thumb Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Rui Hachimura",
+   "team": "Denver Nuggets",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Illness",
+   "rank": 192,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Derrick Jones Jr.",
+   "team": "Denver Nuggets",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Adductor Strain",
+   "rank": 141,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Spencer Jones",
+   "team": "Denver Nuggets",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Thumb Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Joan Beringer",
+   "team": "Minnesota Timberwolves",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Anthony Edwards",
+   "team": "Minnesota Timberwolves",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Arthroscopy",
+   "rank": 7,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Bones Hyland",
+   "team": "Minnesota Timberwolves",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Ankle Sprain",
+   "rank": 199,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jonathan Kuminga",
+   "team": "Minnesota Timberwolves",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Shoulder Sprain",
+   "rank": 140,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Terrence Shannon Jr",
+   "team": "Minnesota Timberwolves",
+   "matchup": "DEN@MIN",
+   "game_date": "12/31/2026",
+   "game_time": "04:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Wrist Contusion",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Tre Donaldson",
+   "team": "Miami Heat",
+   "matchup": "MIA@OKC",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Vladislav Goldin",
+   "team": "Miami Heat",
+   "matchup": "MIA@OKC",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
    "notable": false
@@ -588,7 +1416,7 @@
    "game_time": "08:00",
    "matchup": "BOS@CHI",
    "team": "Chicago Bulls",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/30/2026",
@@ -609,7 +1437,7 @@
    "game_time": "09:00",
    "matchup": "PHI@PHX",
    "team": "Philadelphia 76ers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/30/2026",
@@ -623,7 +1451,7 @@
    "game_time": "10:00",
    "matchup": "HOU@GSW",
    "team": "Houston Rockets",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/30/2026",
@@ -637,70 +1465,70 @@
    "game_time": "01:00",
    "matchup": "SAS@CHA",
    "team": "San Antonio Spurs",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "01:00",
    "matchup": "SAS@CHA",
    "team": "Charlotte Hornets",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "03:00",
    "matchup": "LAC@CLE",
    "team": "LA Clippers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "03:00",
    "matchup": "LAC@CLE",
    "team": "Cleveland Cavaliers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "03:00",
    "matchup": "MIL@ATL",
    "team": "Milwaukee Bucks",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "03:00",
    "matchup": "MIL@ATL",
    "team": "Atlanta Hawks",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "03:00",
    "matchup": "ORL@IND",
    "team": "Orlando Magic",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "03:00",
    "matchup": "ORL@IND",
    "team": "Indiana Pacers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "04:00",
    "matchup": "DEN@MIN",
    "team": "Denver Nuggets",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "04:00",
    "matchup": "DEN@MIN",
    "team": "Minnesota Timberwolves",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
@@ -735,7 +1563,7 @@
    "game_time": "08:00",
    "matchup": "MIA@OKC",
    "team": "Miami Heat",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
