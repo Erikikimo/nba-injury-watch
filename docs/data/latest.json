@@ -1,11 +1,23 @@
 {
  "report": {
-  "label": "12/31/26 05:30 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_05_30AM.pdf",
-  "slot": "2026-12-31T05:30:00-05:00",
-  "fetched_at": "2026-12-31T10:44:20+00:00"
+  "label": "12/31/26 01:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_01_00PM.pdf",
+  "slot": "2026-12-31T13:00:00-05:00",
+  "fetched_at": "2026-12-31T18:14:47+00:00"
  },
  "players": [
+  {
+   "name": "Maliq Brown",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
   {
    "name": "De'Aaron Fox",
    "team": "San Antonio Spurs",
@@ -26,6 +38,18 @@
    "game_time": "01:00",
    "status": "Out",
    "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "David Jones Garcia",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
    "notable": false
@@ -89,6 +113,18 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Grant Williams",
+   "team": "Charlotte Hornets",
+   "matchup": "SAS@CHA",
+   "game_date": "12/31/2026",
+   "game_time": "01:00",
+   "status": "Out",
+   "reason": "Personal Reasons",
+   "rank": 173,
+   "watch": false,
+   "notable": true
   },
   {
    "name": "Bradley Beal",
