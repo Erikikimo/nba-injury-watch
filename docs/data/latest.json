@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/31/26 01:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_01_00PM.pdf",
-  "slot": "2026-12-31T13:00:00-05:00",
-  "fetched_at": "2026-12-31T18:14:47+00:00"
+  "label": "12/31/26 06:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_06_30PM.pdf",
+  "slot": "2026-12-31T18:30:00-05:00",
+  "fetched_at": "2026-12-31T23:38:19+00:00"
  },
  "players": [
   {
@@ -144,7 +144,7 @@
    "matchup": "LAC@CLE",
    "game_date": "12/31/2026",
    "game_time": "03:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Ankle Sprain",
    "rank": 125,
    "watch": false,
@@ -168,7 +168,7 @@
    "matchup": "LAC@CLE",
    "game_date": "12/31/2026",
    "game_time": "03:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Right Foot Injury Management",
    "rank": null,
    "watch": false,
@@ -192,7 +192,7 @@
    "matchup": "LAC@CLE",
    "game_date": "12/31/2026",
    "game_time": "03:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Shoulder Soreness",
    "rank": null,
    "watch": false,
@@ -324,7 +324,7 @@
    "matchup": "MIL@ATL",
    "game_date": "12/31/2026",
    "game_time": "03:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -336,7 +336,7 @@
    "matchup": "MIL@ATL",
    "game_date": "12/31/2026",
    "game_time": "03:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -365,6 +365,18 @@
    "rank": 51,
    "watch": false,
    "notable": true
+  },
+  {
+   "name": "Jock Landale",
+   "team": "Atlanta Hawks",
+   "matchup": "MIL@ATL",
+   "game_date": "12/31/2026",
+   "game_time": "03:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Inflammation",
+   "rank": null,
+   "watch": false,
+   "notable": false
   },
   {
    "name": "Asa Newell",
@@ -408,7 +420,7 @@
    "matchup": "MIL@ATL",
    "game_date": "12/31/2026",
    "game_time": "03:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -516,7 +528,7 @@
    "matchup": "ORL@IND",
    "game_date": "12/31/2026",
    "game_time": "03:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Hamstring Injury Management",
    "rank": null,
    "watch": false,
@@ -720,7 +732,7 @@
    "matchup": "BKN@SAC",
    "game_date": "12/31/2026",
    "game_time": "06:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Right Hip Soreness / Tightness",
    "rank": 165,
    "watch": false,
@@ -732,7 +744,7 @@
    "matchup": "BKN@SAC",
    "game_date": "12/31/2026",
    "game_time": "06:00",
-   "status": "Out",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -744,7 +756,7 @@
    "matchup": "BKN@SAC",
    "game_date": "12/31/2026",
    "game_time": "06:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Left Ankle Injury Management",
    "rank": 167,
    "watch": false,
@@ -756,7 +768,7 @@
    "matchup": "BKN@SAC",
    "game_date": "12/31/2026",
    "game_time": "06:00",
-   "status": "Out",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -792,7 +804,7 @@
    "matchup": "LAL@NOP",
    "game_date": "12/31/2026",
    "game_time": "08:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Hip Contusion",
    "rank": null,
    "watch": false,
@@ -811,6 +823,18 @@
    "notable": true
   },
   {
+   "name": "Walker Kessler",
+   "team": "Los Angeles Lakers",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Illness",
+   "rank": 22,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "Adou Thiero",
    "team": "Los Angeles Lakers",
    "matchup": "LAL@NOP",
@@ -821,6 +845,102 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Saddiq Bey",
+   "team": "New Orleans Pelicans",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Illness",
+   "rank": 88,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Malik Dia",
+   "team": "New Orleans Pelicans",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "AJ Johnson",
+   "team": "New Orleans Pelicans",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - On Assignment",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Herbert Jones",
+   "team": "New Orleans Pelicans",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Ankle Soreness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jaron Pierre Jr.",
+   "team": "New Orleans Pelicans",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Probable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "team": "New Orleans Pelicans",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Illness",
+   "rank": 56,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Julian Reese",
+   "team": "New Orleans Pelicans",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Zion Williamson",
+   "team": "New Orleans Pelicans",
+   "matchup": "LAL@NOP",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Lower Back Pain",
+   "rank": 32,
+   "watch": false,
+   "notable": true
   },
   {
    "name": "Tre Donaldson",
@@ -842,6 +962,18 @@
    "game_time": "08:00",
    "status": "Out",
    "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Tim Hardaway Jr.",
+   "team": "Miami Heat",
+   "matchup": "MIA@OKC",
+   "game_date": "12/31/2026",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Head illness",
    "rank": null,
    "watch": false,
    "notable": false
@@ -905,6 +1037,462 @@
    "rank": 153,
    "watch": true,
    "notable": true
+  },
+  {
+   "name": "OG Anunoby",
+   "team": "New York Knicks",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Toe Sprain",
+   "rank": 75,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jalen Brunson",
+   "team": "New York Knicks",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Cervical Compression",
+   "rank": 42,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Mohamed Diawara",
+   "team": "New York Knicks",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Calf Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Miles McBride",
+   "team": "New York Knicks",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Athletic Pubalgia",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Landry Shamet",
+   "team": "New York Knicks",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Calf Injury Recovery",
+   "rank": 198,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Dillon Brooks",
+   "team": "Phoenix Suns",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Tendon Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Koa Peat",
+   "team": "Phoenix Suns",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Boney Edema",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Mark Williams",
+   "team": "Phoenix Suns",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Shoulder Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Justin Champagnie",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Foot Surgery",
+   "rank": 101,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Anthony Davis",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Not With Team",
+   "rank": 12,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Kyshawn George",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Groin Strain",
+   "rank": 69,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Will Riley",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Migraine",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Alex Sarr",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Thumb Sprain",
+   "rank": 93,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Tristan Vukcevic",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Hip Impingement",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jamir Watkins",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left ACL Repair / Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Scottie Barnes",
+   "team": "Toronto Raptors",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Strain",
+   "rank": 54,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Trayce Jackson-Davis",
+   "team": "Toronto Raptors",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kawhi Leonard",
+   "team": "Toronto Raptors",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Surgery",
+   "rank": 9,
+   "watch": true,
+   "notable": true
+  },
+  {
+   "name": "Jakob Poeltl",
+   "team": "Toronto Raptors",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Rib Contusion",
+   "rank": 132,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Immanuel Quickley",
+   "team": "Toronto Raptors",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Right Finger Sprain",
+   "rank": 67,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "John Collins",
+   "team": "Detroit Pistons",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": 143,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Cade Cunningham",
+   "team": "Detroit Pistons",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Tendinopathy",
+   "rank": 13,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Elijah Harkless",
+   "team": "Detroit Pistons",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Questionable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Ugonna Onyenso",
+   "team": "Detroit Pistons",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Taurean Prince",
+   "team": "Detroit Pistons",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Arthroscopy",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kentavious Caldwell-Pope",
+   "team": "Philadelphia 76ers",
+   "matchup": "PHI@MIL",
+   "game_date": "01/01/2027",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left Toe Sprain",
+   "rank": 177,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "VJ Edgecombe",
+   "team": "Philadelphia 76ers",
+   "matchup": "PHI@MIL",
+   "game_date": "01/01/2027",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Lumbar Spine Contusion",
+   "rank": 35,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Ariel Hukporti",
+   "team": "Philadelphia 76ers",
+   "matchup": "PHI@MIL",
+   "game_date": "01/01/2027",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Cooper Flagg",
+   "team": "Dallas Mavericks",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Doubtful",
+   "reason": "Injury/Illness - Right Arm Contusion",
+   "rank": 8,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Daniel Gafford",
+   "team": "Dallas Mavericks",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Doubtful",
+   "reason": "Injury/Illness - Left Knee Sprain",
+   "rank": 105,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jett Howard",
+   "team": "Dallas Mavericks",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kyrie Irving",
+   "team": "Dallas Mavericks",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Injury Management",
+   "rank": 20,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Tobi Lawal",
+   "team": "Dallas Mavericks",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Ankle Impingement",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Dereck Lively II",
+   "team": "Dallas Mavericks",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Foot Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Caleb Martin",
+   "team": "Dallas Mavericks",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Doubtful",
+   "reason": "Injury/Illness - Left Ankle Contusion",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "P.J. Washington",
+   "team": "Dallas Mavericks",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Fourth Finger Sprain",
+   "rank": 115,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Tari Eason",
+   "team": "Houston Rockets",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Left IT Band Strain",
+   "rank": 123,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Julian Phillips",
+   "team": "Houston Rockets",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
   }
  ],
  "teams": [
@@ -1004,7 +1592,7 @@
    "game_time": "08:00",
    "matchup": "LAL@NOP",
    "team": "New Orleans Pelicans",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
@@ -1025,14 +1613,14 @@
    "game_time": "09:00",
    "matchup": "NYK@PHX",
    "team": "New York Knicks",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "12/31/2026",
    "game_time": "09:00",
    "matchup": "NYK@PHX",
    "team": "Phoenix Suns",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
@@ -1046,7 +1634,7 @@
    "game_time": "05:00",
    "matchup": "SAS@WAS",
    "team": "Washington Wizards",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
@@ -1060,7 +1648,7 @@
    "game_time": "07:30",
    "matchup": "LAC@TOR",
    "team": "Toronto Raptors",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
@@ -1074,14 +1662,14 @@
    "game_time": "07:30",
    "matchup": "ORL@DET",
    "team": "Detroit Pistons",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
    "game_time": "08:00",
    "matchup": "PHI@MIL",
    "team": "Philadelphia 76ers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
@@ -1095,14 +1683,14 @@
    "game_time": "08:30",
    "matchup": "DAL@HOU",
    "team": "Dallas Mavericks",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
    "game_time": "08:30",
    "matchup": "DAL@HOU",
    "team": "Houston Rockets",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
