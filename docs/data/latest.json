@@ -1,9 +1,9 @@
 {
  "report": {
-  "label": "12/31/26 06:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_06_30PM.pdf",
-  "slot": "2026-12-31T18:30:00-05:00",
-  "fetched_at": "2026-12-31T23:38:19+00:00"
+  "label": "12/31/26 10:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_10_45PM.pdf",
+  "slot": "2026-12-31T22:45:00-05:00",
+  "fetched_at": "2027-01-01T04:00:07+00:00"
  },
  "players": [
   {
@@ -852,7 +852,7 @@
    "matchup": "LAL@NOP",
    "game_date": "12/31/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Illness",
    "rank": 88,
    "watch": false,
@@ -888,7 +888,7 @@
    "matchup": "LAL@NOP",
    "game_date": "12/31/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Right Ankle Soreness",
    "rank": null,
    "watch": false,
@@ -900,7 +900,7 @@
    "matchup": "LAL@NOP",
    "game_date": "12/31/2026",
    "game_time": "08:00",
-   "status": "Probable",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -912,7 +912,7 @@
    "matchup": "LAL@NOP",
    "game_date": "12/31/2026",
    "game_time": "08:00",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Injury/Illness - Illness",
    "rank": 56,
    "watch": false,
@@ -1056,7 +1056,7 @@
    "matchup": "NYK@PHX",
    "game_date": "12/31/2026",
    "game_time": "09:00",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "Injury/Illness - Right Cervical Compression",
    "rank": 42,
    "watch": false,
@@ -1109,6 +1109,18 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Dejounte Murray",
+   "team": "Phoenix Suns",
+   "matchup": "NYK@PHX",
+   "game_date": "12/31/2026",
+   "game_time": "09:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Illness",
+   "rank": 82,
+   "watch": false,
+   "notable": true
   },
   {
    "name": "Koa Peat",
@@ -1493,6 +1505,138 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Devin Carter",
+   "team": "Boston Celtics",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Doubtful",
+   "reason": "Injury/Illness - Right Wrist Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Mitchell Robinson",
+   "team": "Boston Celtics",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "Rest",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jayson Tatum",
+   "team": "Boston Celtics",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "Rest",
+   "rank": 18,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Jonas Aidoo",
+   "team": "Utah Jazz",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Ace Bailey",
+   "team": "Utah Jazz",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hip Soreness / Tightness",
+   "rank": 113,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Josh Green",
+   "team": "Utah Jazz",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Ankle Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jaxson Hayes",
+   "team": "Utah Jazz",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Tendinitis",
+   "rank": 103,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Chucky Hepburn",
+   "team": "Utah Jazz",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Harrison Ingram",
+   "team": "Utah Jazz",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Questionable",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jusuf Nurkic",
+   "team": "Utah Jazz",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Foot / Heel Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Darryn Peterson",
+   "team": "Utah Jazz",
+   "matchup": "BOS@UTA",
+   "game_date": "01/01/2027",
+   "game_time": "09:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Adductor Strain",
+   "rank": 87,
+   "watch": false,
+   "notable": true
   }
  ],
  "teams": [
@@ -1697,14 +1841,14 @@
    "game_time": "09:30",
    "matchup": "BOS@UTA",
    "team": "Boston Celtics",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
    "game_time": "09:30",
    "matchup": "BOS@UTA",
    "team": "Utah Jazz",
-   "submitted": false
+   "submitted": true
   }
  ]
 }
