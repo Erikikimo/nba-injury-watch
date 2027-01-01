@@ -1,11 +1,71 @@
 {
  "report": {
-  "label": "01/01/27 07:15 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_07_15AM.pdf",
-  "slot": "2027-01-01T07:15:00-05:00",
-  "fetched_at": "2027-01-01T12:21:39+00:00"
+  "label": "01/01/27 03:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_00PM.pdf",
+  "slot": "2027-01-01T15:00:00-05:00",
+  "fetched_at": "2027-01-01T20:07:27+00:00"
  },
  "players": [
+  {
+   "name": "Stephon Castle",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Rest",
+   "rank": 92,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Julian Champagnie",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Rest",
+   "rank": 109,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "De'Aaron Fox",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": 110,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Hamstring Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jayden Quaintance",
+   "team": "San Antonio Spurs",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
   {
    "name": "Justin Champagnie",
    "team": "Washington Wizards",
@@ -19,18 +79,6 @@
    "notable": true
   },
   {
-   "name": "Anthony Davis",
-   "team": "Washington Wizards",
-   "matchup": "SAS@WAS",
-   "game_date": "01/01/2027",
-   "game_time": "05:00",
-   "status": "Out",
-   "reason": "Not With Team",
-   "rank": 12,
-   "watch": false,
-   "notable": true
-  },
-  {
    "name": "Kyshawn George",
    "team": "Washington Wizards",
    "matchup": "SAS@WAS",
@@ -40,6 +88,54 @@
    "reason": "Injury/Illness - Right Groin Strain",
    "rank": 69,
    "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Anthony Gill",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Not With Team",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Draymond Green",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Trade Pending",
+   "rank": 182,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Moses Moody",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Trade Pending",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kristaps Porzingis",
+   "team": "Washington Wizards",
+   "matchup": "SAS@WAS",
+   "game_date": "01/01/2027",
+   "game_time": "05:00",
+   "status": "Out",
+   "reason": "Trade Pending",
+   "rank": null,
+   "watch": true,
    "notable": true
   },
   {
@@ -91,6 +187,66 @@
    "notable": false
   },
   {
+   "name": "Bradley Beal",
+   "team": "LA Clippers",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Darius Garland",
+   "team": "LA Clippers",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Injury Management",
+   "rank": 125,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Nick Martinelli",
+   "team": "LA Clippers",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Baba Miller",
+   "team": "LA Clippers",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Illness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jordan Miller",
+   "team": "LA Clippers",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Rotator Cuff Surgery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Scottie Barnes",
    "team": "Toronto Raptors",
    "matchup": "LAC@TOR",
@@ -110,6 +266,18 @@
    "game_time": "07:30",
    "status": "Out",
    "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Tyreke Key",
+   "team": "Toronto Raptors",
+   "matchup": "LAC@TOR",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
    "notable": false
@@ -151,6 +319,78 @@
    "notable": true
   },
   {
+   "name": "Paolo Banchero",
+   "team": "Orlando Magic",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right High Ankle Sprain",
+   "rank": 60,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Goga Bitadze",
+   "team": "Orlando Magic",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left ruptured pectoral tendon",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Jonathan Isaac",
+   "team": "Orlando Magic",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Knee Injury Management",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Izaiyah Nelson",
+   "team": "Orlando Magic",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left ankle injury recovery",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Noah Penda",
+   "team": "Orlando Magic",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Right partially torn hamstring",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Franz Wagner",
+   "team": "Orlando Magic",
+   "matchup": "ORL@DET",
+   "game_date": "01/01/2027",
+   "game_time": "07:30",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Sprain",
+   "rank": 31,
+   "watch": false,
+   "notable": true
+  },
+  {
    "name": "John Collins",
    "team": "Detroit Pistons",
    "matchup": "ORL@DET",
@@ -180,7 +420,7 @@
    "matchup": "ORL@DET",
    "game_date": "01/01/2027",
    "game_time": "07:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -245,6 +485,66 @@
    "rank": null,
    "watch": false,
    "notable": false
+  },
+  {
+   "name": "Jaime Jaquez Jr.",
+   "team": "Milwaukee Bucks",
+   "matchup": "PHI@MIL",
+   "game_date": "01/01/2027",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Left Ankle Synovitis",
+   "rank": 179,
+   "watch": false,
+   "notable": true
+  },
+  {
+   "name": "Kam Jones",
+   "team": "Milwaukee Bucks",
+   "matchup": "PHI@MIL",
+   "game_date": "01/01/2027",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Kyle Kuzma",
+   "team": "Milwaukee Bucks",
+   "matchup": "PHI@MIL",
+   "game_date": "01/01/2027",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right External Oblique Muscle Strain",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Ryan Rollins",
+   "team": "Milwaukee Bucks",
+   "matchup": "PHI@MIL",
+   "game_date": "01/01/2027",
+   "game_time": "08:00",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Lumbar Spine Spasm",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
+   "name": "Myles Turner",
+   "team": "Milwaukee Bucks",
+   "matchup": "PHI@MIL",
+   "game_date": "01/01/2027",
+   "game_time": "08:00",
+   "status": "Out",
+   "reason": "Injury/Illness - Right MCL Sprain",
+   "rank": 104,
+   "watch": false,
+   "notable": true
   },
   {
    "name": "Cooper Flagg",
@@ -343,6 +643,18 @@
    "notable": true
   },
   {
+   "name": "Quadir Copeland",
+   "team": "Houston Rockets",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Out",
+   "reason": "G League - Two-Way",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Tari Eason",
    "team": "Houston Rockets",
    "matchup": "DAL@HOU",
@@ -367,12 +679,24 @@
    "notable": false
   },
   {
+   "name": "Marcus Smart",
+   "team": "Houston Rockets",
+   "matchup": "DAL@HOU",
+   "game_date": "01/01/2027",
+   "game_time": "08:30",
+   "status": "Questionable",
+   "reason": "Injury/Illness - Illness",
+   "rank": null,
+   "watch": false,
+   "notable": false
+  },
+  {
    "name": "Devin Carter",
    "team": "Boston Celtics",
    "matchup": "BOS@UTA",
    "game_date": "01/01/2027",
    "game_time": "09:30",
-   "status": "Doubtful",
+   "status": "Out",
    "reason": "Injury/Illness - Right Wrist Sprain",
    "rank": null,
    "watch": false,
@@ -384,7 +708,7 @@
    "matchup": "BOS@UTA",
    "game_date": "01/01/2027",
    "game_time": "09:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Rest",
    "rank": null,
    "watch": false,
@@ -396,7 +720,7 @@
    "matchup": "BOS@UTA",
    "game_date": "01/01/2027",
    "game_time": "09:30",
-   "status": "Questionable",
+   "status": "Out",
    "reason": "Rest",
    "rank": 18,
    "watch": false,
@@ -408,7 +732,7 @@
    "matchup": "BOS@UTA",
    "game_date": "01/01/2027",
    "game_time": "09:30",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -456,7 +780,7 @@
    "matchup": "BOS@UTA",
    "game_date": "01/01/2027",
    "game_time": "09:30",
-   "status": "Questionable",
+   "status": "Available",
    "reason": "G League - Two-Way",
    "rank": null,
    "watch": false,
@@ -505,7 +829,7 @@
    "game_time": "05:00",
    "matchup": "SAS@WAS",
    "team": "San Antonio Spurs",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
@@ -519,7 +843,7 @@
    "game_time": "07:30",
    "matchup": "LAC@TOR",
    "team": "LA Clippers",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
@@ -533,7 +857,7 @@
    "game_time": "07:30",
    "matchup": "ORL@DET",
    "team": "Orlando Magic",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
@@ -554,7 +878,7 @@
    "game_time": "08:00",
    "matchup": "PHI@MIL",
    "team": "Milwaukee Bucks",
-   "submitted": false
+   "submitted": true
   },
   {
    "game_date": "01/01/2027",
